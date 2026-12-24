@@ -1,13 +1,9 @@
 {
-  "updated_at": "2026-12-23T16:25:59.484875+00:00",
+  "updated_at": "2026-12-24T01:16:03.788145+00:00",
   "data_referencia": "2026-12-23",
   "airport_icao": "SBEG",
   "airport_name": "Manaus",
-  "airport_info": {
-    "sg_aerodromo_icao": "SBEG",
-    "sg_aerodromo_iata": "MAO",
-    "descricao": "EDUARDO GOMES - MANAUS - AM - BRASIL"
-  },
+  "airport_info": {},
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
   "arrivals": [
